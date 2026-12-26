@@ -1,6 +1,6 @@
 # Shelter Match
 
-[**Open the live demo**](https://mauricechartee.github.io/kaggle-petfinder-ai-fur-good/) · [Watch the 1 min 55 s walkthrough](https://mauricechartee.github.io/kaggle-petfinder-ai-fur-good/walkthrough.mp4) · [Read the executed notebook](evidence/analysis-executed.ipynb) · [Download the clean notebook](evidence/analysis.ipynb)
+[**Open the live demo**](https://mauricechartee.github.io/kaggle-petfinder-ai-fur-good/) · [Watch the 1 min 55 s walkthrough](https://youtu.be/DW9aCvwYvUA) · [Read the executed notebook](evidence/analysis-executed.ipynb) · [Download the clean notebook](evidence/analysis.ipynb)
 
 ![Shelter Match. One sponsor pool, six rescue funds. An orange cat and a black and white dog sit together.](docs/cover.png)
 
@@ -67,3 +67,9 @@ GitHub Pages serves `docs/index.html`, a byte-for-byte copy of the tested demo. 
 ## Data and assets
 
 The base rates and traffic mixes are hypothetical. The low-response sensitivity case uses two published rounded response rates, 1.8% and 2.1%, from [Karlan and List, 2007, Table 2A](https://doi.org/10.1257/aer.97.5.1774). Their sample comprised previous donors contacted by US direct mail. This provides a scale check only. No individual records are included. The [illustration and its generation prompt](assets/README.md) are included for reproducibility.
+
+## License
+
+The software, including the notebook code, is available under the [MIT License](LICENSE).
+The original written documentation, including the notebook narrative, is licensed under
+[Creative Commons Attribution 4.0 International](LICENSE-DOCS.md).
