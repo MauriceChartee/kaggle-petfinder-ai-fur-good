@@ -1,0 +1,95 @@
+
+INDEPENDENT REFITS   •   300 paired months   •   RM200 pool
+Arm    Scenario    Policy         Gross RM   Δ vs first [95% MC]       Funds reached
+200    stable      none             597.53   -251.27 [-253.51, -249.02]   0.00/6
+200    stable      first_come       848.80    +0.00 [ +0.00,  +0.00]   5.82/6
+200    stable      late_release     869.57   +20.77 [+17.59, +23.94]   3.10/6
+200    stable      paced            869.50   +20.70 [+17.40, +24.00]   2.91/6
+200    stable      broad            848.97    +0.17 [ -0.15,  +0.48]   6.00/6
+200    stable      shared           849.87    +1.07 [ +0.33,  +1.80]   6.00/6
+200    no_effect   none             597.53   -200.00 [-200.00, -200.00]   0.00/6
+200    no_effect   first_come       797.53    +0.00 [ +0.00,  +0.00]   5.64/6
+200    no_effect   late_release     791.97    -5.57 [ -7.10,  -4.03]   4.62/6
+200    no_effect   paced            797.43    -0.10 [ -0.25,  +0.05]   4.76/6
+200    no_effect   broad            797.53    +0.00 [ +0.00,  +0.00]   5.99/6
+200    no_effect   shared           797.53    +0.00 [ +0.00,  +0.00]   5.99/6
+200    shifted     none             597.53   -251.60 [-253.92, -249.28]   0.00/6
+200    shifted     first_come       849.13    +0.00 [ +0.00,  +0.00]   5.67/6
+200    shifted     late_release     845.93    -3.20 [ -5.82,  -0.58]   3.95/6
+200    shifted     paced            846.30    -2.83 [ -5.54,  -0.13]   4.00/6
+200    shifted     broad            848.90    -0.23 [ -0.63,  +0.16]   6.00/6
+200    shifted     shared           848.77    -0.37 [ -0.92,  +0.19]   6.00/6
+200    skewed      none             858.40   -228.97 [-230.76, -227.17]   0.00/6
+200    skewed      first_come      1087.37    +0.00 [ +0.00,  +0.00]   4.34/6
+200    skewed      late_release    1097.23    +9.87 [ +7.19, +12.54]   4.14/6
+200    skewed      paced           1095.50    +8.13 [ +5.69, +10.57]   4.05/6
+200    skewed      broad           1090.83    +3.47 [ +2.63,  +4.30]   5.81/6
+200    skewed      shared          1091.93    +4.57 [ +3.42,  +5.72]   5.80/6
+200    low         none             179.57   -211.60 [-214.90, -208.30]   0.00/6
+200    low         first_come       391.17    +0.00 [ +0.00,  +0.00]   5.78/6
+200    low         late_release     286.67   -104.50 [-108.60, -100.40]   3.91/6
+200    low         paced            391.17    +0.00 [ +0.00,  +0.00]   5.78/6
+200    low         broad            391.17    +0.00 [ +0.00,  +0.00]   5.78/6
+200    low         shared           391.17    +0.00 [ +0.00,  +0.00]   5.78/6
+200    adverse     none             597.53   -217.63 [-219.78, -215.48]   0.00/6
+200    adverse     first_come       815.17    +0.00 [ +0.00,  +0.00]   5.32/6
+200    adverse     late_release     793.63   -21.53 [-25.59, -17.48]   4.58/6
+200    adverse     paced            804.07   -11.10 [-13.88,  -8.32]   4.57/6
+200    adverse     broad            812.47    -2.70 [ -3.43,  -1.97]   5.94/6
+200    adverse     shared           812.13    -3.03 [ -3.96,  -2.11]   5.94/6
+2000   stable      none             597.53   -251.27 [-253.51, -249.02]   0.00/6
+2000   stable      first_come       848.80    +0.00 [ +0.00,  +0.00]   5.82/6
+2000   stable      late_release     888.80   +40.00 [+37.18, +42.82]   3.35/6
+2000   stable      paced            889.20   +40.40 [+37.48, +43.32]   3.10/6
+2000   stable      broad            848.97    +0.17 [ -0.15,  +0.48]   6.00/6
+2000   stable      shared           882.37   +33.57 [+31.21, +35.92]   6.00/6
+2000   no_effect   none             597.53   -200.00 [-200.00, -200.00]   0.00/6
+2000   no_effect   first_come       797.53    +0.00 [ +0.00,  +0.00]   5.64/6
+2000   no_effect   late_release     785.67   -11.87 [-14.12,  -9.61]   5.30/6
+2000   no_effect   paced            797.43    -0.10 [ -0.30,  +0.10]   5.57/6
+2000   no_effect   broad            797.53    +0.00 [ +0.00,  +0.00]   5.99/6
+2000   no_effect   shared           797.47    -0.07 [ -0.16,  +0.03]   5.99/6
+2000   shifted     none             597.53   -251.60 [-253.92, -249.28]   0.00/6
+2000   shifted     first_come       849.13    +0.00 [ +0.00,  +0.00]   5.67/6
+2000   shifted     late_release     844.60    -4.53 [ -7.34,  -1.73]   4.98/6
+2000   shifted     paced            846.93    -2.20 [ -4.93,  +0.53]   5.09/6
+2000   shifted     broad            848.90    -0.23 [ -0.63,  +0.16]   6.00/6
+2000   shifted     shared           847.00    -2.13 [ -4.50,  +0.23]   6.00/6
+2000   skewed      none             858.40   -228.97 [-230.76, -227.17]   0.00/6
+2000   skewed      first_come      1087.37    +0.00 [ +0.00,  +0.00]   4.34/6
+2000   skewed      late_release    1104.27   +16.90 [+14.02, +19.78]   4.93/6
+2000   skewed      paced           1100.87   +13.50 [+10.93, +16.07]   4.86/6
+2000   skewed      broad           1090.70    +3.33 [ +2.49,  +4.18]   5.80/6
+2000   skewed      shared          1104.33   +16.97 [+14.56, +19.37]   5.72/6
+2000   low         none             179.57   -211.60 [-214.90, -208.30]   0.00/6
+2000   low         first_come       391.17    +0.00 [ +0.00,  +0.00]   5.78/6
+2000   low         late_release     288.33   -102.83 [-106.72, -98.94]   3.99/6
+2000   low         paced            391.17    +0.00 [ +0.00,  +0.00]   5.78/6
+2000   low         broad            391.17    +0.00 [ +0.00,  +0.00]   5.78/6
+2000   low         shared           391.17    +0.00 [ +0.00,  +0.00]   5.78/6
+2000   adverse     none             597.53   -217.63 [-219.78, -215.48]   0.00/6
+2000   adverse     first_come       815.17    +0.00 [ +0.00,  +0.00]   5.32/6
+2000   adverse     late_release     765.80   -49.37 [-53.35, -45.38]   5.57/6
+2000   adverse     paced            792.97   -22.20 [-25.03, -19.37]   5.72/6
+2000   adverse     broad            812.43    -2.73 [ -3.47,  -1.99]   5.94/6
+2000   adverse     shared           792.87   -22.30 [-24.76, -19.84]   5.92/6
+
+EARLIER SINGLE-PILOT CHECK
+SYNTHETIC ONLY   •   RM per 1,000 visits   •   gross before fees
+Eligible funds: Foster supplies, Vaccinations
+Scenario     Policy                   Donors  Sponsor    Gross   Donor Δ vs first come [95% MC]
+stable       none                     601.44     0.00   601.44   -48.60 [-50.27, -46.93]
+stable       first_come               650.04   200.00   850.04   +0.00 [+0.00, +0.00]
+stable       highest_conversion       620.68   199.98   820.66   -29.36 [-31.02, -27.70]
+stable       incremental_share        695.46   192.36   887.82   +45.42 [+43.33, +47.51]
+stable       late_release             693.00   199.98   892.98   +42.96 [+40.91, +45.01]
+no_effect    none                     601.44     0.00   601.44   +0.00 [+0.00, +0.00]
+no_effect    first_come               601.44   200.00   801.44   +0.00 [+0.00, +0.00]
+no_effect    highest_conversion       601.44   199.92   801.36   +0.00 [+0.00, +0.00]
+no_effect    incremental_share        601.44   117.98   719.42   +0.00 [+0.00, +0.00]
+no_effect    late_release             601.44   188.22   789.66   +0.00 [+0.00, +0.00]
+shifted      none                     601.44     0.00   601.44   -48.82 [-50.47, -47.17]
+shifted      first_come               650.26   200.00   850.26   +0.00 [+0.00, +0.00]
+shifted      highest_conversion       654.34   200.00   854.34   +4.08 [+2.53, +5.63]
+shifted      incremental_share        637.84   152.40   790.24   -12.42 [-14.54, -10.30]
+shifted      late_release             649.02   198.90   847.92   -1.24 [-3.41, +0.93]

@@ -1,0 +1,55 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+A sponsor offers RM200 for a rescue shelter. Which gifts should it match, and how can every fund get a chance?
+
+00:00:06.000 --> 00:00:12.873
+Start with a gift to the food pantry. Each of six funds has a protected first match of RM10.
+
+00:00:12.873 --> 00:00:19.647
+The first gift used one match. A second gift to the same fund now goes through without a sponsor top-up.
+
+00:00:19.647 --> 00:00:24.920
+The model compares gift rates with and without matching. Vaccinations is one of two priority funds.
+
+00:00:24.920 --> 00:00:31.693
+Change the gift to RM25. The sponsor still adds only RM10, so this visit sends RM35 to the simulated shelter.
+
+00:00:31.693 --> 00:00:37.930
+Three gifts total RM45 from donors and RM20 from the sponsor. No real money moves in this demo.
+
+00:00:37.930 --> 00:00:43.930
+In a live pilot, a verified shelter would receive confirmed gifts and draw each match once from a prepaid sponsor pool.
+
+00:00:43.930 --> 00:00:51.540
+If the pool is spending slowly, matching opens to everyone sooner. Skip ahead without adding any gifts.
+
+00:00:51.540 --> 00:00:57.377
+A shelter can try its own numbers. Each row compares two equally sized groups, with and without a match offer.
+
+00:00:57.377 --> 00:01:03.213
+Change the pilot. The model now gives Rescue transport and Food pantry priority for extra matches.
+
+00:01:03.213 --> 00:01:09.450
+With equal giving rates, there is no evidence for picking favorites. Every fund can use extra matches.
+
+00:01:09.450 --> 00:01:15.787
+The lab compares six rules on identical simulated visits. Each of 300 trials trains a new model on a fictional pilot.
+
+00:01:15.787 --> 00:01:21.887
+With stable behavior, Shelter Match averaged RM33.57 more than first come per 1,000 visits. The data are synthetic.
+
+00:01:21.887 --> 00:01:28.287
+Hosting and browser inference can cost RM0. After the example card fees, about RM794 remains for the shelter.
+
+00:01:28.287 --> 00:01:34.587
+Every fund got a match in all 300 stable months. Pacing alone raised RM6.83 more but reached only 3.10 funds on average.
+
+00:01:34.587 --> 00:01:41.223
+If donor response changes after training, the advantage disappears. The uncertainty interval now includes zero.
+
+00:01:41.223 --> 00:01:47.760
+If offers discourage giving in the top two funds, the strategy loses RM22.30 against first come. Pause and investigate.
+
+00:01:47.760 --> 00:01:54.597
+A real pilot would compare net receipts and access against first come before asking more shelters to adopt it.

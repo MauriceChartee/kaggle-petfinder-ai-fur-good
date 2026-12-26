@@ -1,0 +1,21 @@
+test_budget_and_failed_gifts (test_matching.MatchingTests.test_budget_and_failed_gifts) ... ok
+test_costs_use_unrounded_means (test_matching.MatchingTests.test_costs_use_unrounded_means) ... ok
+test_counts_are_sufficient_and_checked (test_matching.MatchingTests.test_counts_are_sufficient_and_checked) ... ok
+test_declined_gift_does_not_consume_reservation (test_matching.MatchingTests.test_declined_gift_does_not_consume_reservation) ... ok
+test_holdout_and_cap (test_matching.MatchingTests.test_holdout_and_cap) ... ok
+test_offline_build_and_notebook (test_matching.MatchingTests.test_offline_build_and_notebook) ... ok
+test_paced_release_stays_open_after_spend (test_matching.MatchingTests.test_paced_release_stays_open_after_spend) ... ok
+test_pacing_order_and_zero_evidence (test_matching.MatchingTests.test_pacing_order_and_zero_evidence) ... ok
+test_pilot_and_prior (test_matching.MatchingTests.test_pilot_and_prior) ... ok
+test_protect_first_match_and_allow_priority_extras (test_matching.MatchingTests.test_protect_first_match_and_allow_priority_extras) ... ok
+test_protected_fallback_shares_extras (test_matching.MatchingTests.test_protected_fallback_shares_extras) ... ok
+test_ranking_differs_from_conversion (test_matching.MatchingTests.test_ranking_differs_from_conversion) ... ok
+test_refits_and_controls (test_matching.MatchingTests.test_refits_and_controls) ... ok
+test_release_boundary (test_matching.MatchingTests.test_release_boundary) ... ok
+test_sparse_and_unhelpful_funds (test_matching.MatchingTests.test_sparse_and_unhelpful_funds) ... ok
+test_weak_evidence_and_single_outlier (test_matching.MatchingTests.test_weak_evidence_and_single_outlier) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 43.866s
+
+OK
