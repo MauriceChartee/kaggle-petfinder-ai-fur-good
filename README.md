@@ -1,6 +1,6 @@
 # Shelter Match
 
-[**Open the live demo**](https://mauricechartee.github.io/kaggle-petfinder-ai-fur-good/) · [Watch the 1 min 55 s walkthrough](https://youtu.be/DW9aCvwYvUA) · [Read the executed notebook](evidence/analysis-executed.ipynb) · [Download the clean notebook](evidence/analysis.ipynb)
+[**Open the live demo**](https://mauricechartee.github.io/kaggle-petfinder-ai-fur-good/) · [Watch the 1 min 55 s walkthrough](https://youtu.be/DW9aCvwYvUA) · [Open the Kaggle notebook](https://www.kaggle.com/code/n0isyboy/shelter-match-which-gifts-should-a-sponsor-match)
 
 ![Shelter Match. One sponsor pool, six rescue funds. An orange cat and a black and white dog sit together.](docs/cover.png)
 
@@ -53,7 +53,7 @@ python3 -m unittest -v
 python3 -m http.server 8000 --bind 127.0.0.1 --directory outputs
 ```
 
-Open `http://127.0.0.1:8000/demo.html`, or just open the generated HTML file. The build also writes a standalone `analysis.ipynb` and `results.json`. The [Python source](matching.py) contains all rates, seeds and thresholds. The notebook runs end to end on CPU. The model uses Python's standard library. The chart uses IPython when present and also prints the values.
+Open `http://127.0.0.1:8000/demo.html`, or just open the generated HTML file. The build also writes a standalone `analysis.ipynb` and `results.json`. The [Python source](matching.py) contains all rates, seeds and thresholds. The notebook runs end to end on CPU. The repository includes both the [executed notebook](evidence/analysis-executed.ipynb) and a [clean copy for reruns](evidence/analysis.ipynb). The model uses Python's standard library. The chart uses IPython when present and also prints the values.
 
 [16 unit tests](evidence/tests.txt) include full notebook replay. [109 browser checks](evidence/browser-checks.json) cover plan validation, fresh fits, 1,000-visit replays, exhaustion, CSV export, 36 study settings and widths from 320 to 1,440 pixels. To regenerate browser evidence, install Chromium with Playwright or set `CHROMIUM_PATH` to an existing Chromium-based browser. Optional commands with uv follow.
 
@@ -73,3 +73,4 @@ The base rates and traffic mixes are hypothetical. The low-response sensitivity 
 The software, including the notebook code, is available under the [MIT License](LICENSE).
 The original written documentation, including the notebook narrative, is licensed under
 [Creative Commons Attribution 4.0 International](LICENSE-DOCS.md).
+The notebook published on Kaggle is also available under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
